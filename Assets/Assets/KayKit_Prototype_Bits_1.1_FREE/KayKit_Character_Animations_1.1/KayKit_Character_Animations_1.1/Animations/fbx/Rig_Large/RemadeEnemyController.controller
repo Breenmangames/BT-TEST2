@@ -61,7 +61,7 @@ BlendTree:
   m_Name: InputMagnitude
   m_Childs:
   - serializedVersion: 2
-    m_Motion: {fileID: 1460693139144201248, guid: 0b2300010a39b094bb202ddc02d715eb, type: 3}
+    m_Motion: {fileID: 345275505875579249, guid: 4c67c8dec07667e4599ad77a10e58b67, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: 0}
     m_TimeScale: 1

@@ -173,9 +173,10 @@ public class EnemyController : MonoBehaviour
 
             transform.rotation = Quaternion.Slerp(startRotation, targetRotation, t);
             yield return null;
+            Destroy(gameObject, deathRotationDuration);
         }
 
-        transform.rotation = targetRotation;
+        //transform.rotation = targetRotation;
     }
     public void SetRetreat()
     {
