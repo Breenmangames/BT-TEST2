@@ -15,6 +15,7 @@ public class InputScript : MonoBehaviour
 
     public Vector2 moveAxis;
     private float verticalVel;
+    private float gravity = 9.8f;
 
     [Header("Settings")]
     [SerializeField] float movementSpeed;
@@ -43,7 +44,7 @@ public class InputScript : MonoBehaviour
         if (controller.isGrounded && verticalVel < 0f)
             verticalVel = -2f;
         else
-            verticalVel += 9.81f * Time.deltaTime;
+            verticalVel +=  -gravity * Time.deltaTime;
 
         controller.Move(Vector3.up * verticalVel * fallSpeed * Time.deltaTime);
     }
@@ -104,8 +105,17 @@ public class InputScript : MonoBehaviour
     {
         float inputMagnitude = moveAxis.magnitude;
 
-        if (inputMagnitude > 0.01f)
+        if (inputMagnitude > 0.1f)
+        {
+            anim.SetFloat("InputMagnitude", inputMagnitude, 0.05f, Time.deltaTime);
             PlayerMoveAndRotation();
+        }
+        else if (inputMagnitude < 0.1f)
+        {
+            anim.SetFloat("InputMagnitude", inputMagnitude, 0.05f, Time.deltaTime);
+        }
+
+        
 
 
         anim.SetFloat("InputMagnitude", inputMagnitude * acceleration, 0.1f, Time.deltaTime);
