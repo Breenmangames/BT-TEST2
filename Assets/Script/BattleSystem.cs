@@ -99,7 +99,7 @@ public class BattleSystem : MonoBehaviour
         {
             
             lockedTarget = enemyAI.RandomEnemy();
-           
+
         }
 
         // Final check
@@ -269,7 +269,7 @@ public class BattleSystem : MonoBehaviour
         }
             
         return Vector3.Distance(transform.position, target.transform.position);
-        Debug.Log("Distance to target: " + Vector3.Distance(transform.position, target.transform.position));
+       
     }
 
     public Vector3 TargetOffset(Transform target)

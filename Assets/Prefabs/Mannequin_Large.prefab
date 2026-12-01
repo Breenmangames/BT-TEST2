@@ -22,15 +22,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -50.92
+      value: 2.32
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.24
+      value: -0.13
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 5.18
+      value: -6.13
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalRotation.w
@@ -217,13 +217,13 @@ CharacterController:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Height: 4.15
+  m_Height: 3.72
   m_Radius: 0.82
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
-  m_Center: {x: 0, y: 2.03, z: 0}
+  m_Center: {x: 0, y: 2.04, z: 0}
 --- !u!114 &231632982505615034
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -265,6 +265,11 @@ MonoBehaviour:
   OnRetreat:
     m_PersistentCalls:
       m_Calls: []
+  OnMove:
+    m_PersistentCalls:
+      m_Calls: []
+  deathRotationDuration: 0.5
+  deathRotationOffset: {x: 90, y: 0, z: 0}
 --- !u!95 &8115887142701265827
 Animator:
   serializedVersion: 7

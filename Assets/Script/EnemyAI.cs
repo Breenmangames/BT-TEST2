@@ -141,7 +141,9 @@ public class EnemyAI : MonoBehaviour
         for (int i = 0; i < allEnemies.Length; i++)
         {
             if (allEnemies[i].enemyScript.isActiveAndEnabled)
+            {
                 count++;
+            }
         }
         aliveEnemyCount = count;
         return count;

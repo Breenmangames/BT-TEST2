@@ -125,11 +125,11 @@ public class EnemyController : MonoBehaviour
             isStunned = false;
         }
     }
-
     void OnPlayerCounter(EnemyController target)
     {
         if (target == this)
         {
+            isLockedTarget = false;
             PrepareAttack(false);
         }
     }

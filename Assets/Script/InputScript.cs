@@ -19,7 +19,7 @@ public class InputScript : MonoBehaviour
     [Header("Settings")]
     [SerializeField] float movementSpeed;
     [SerializeField] float rotationSpeed = 0.1f;
-    [SerializeField] float fallSpeed = 1f;
+    [SerializeField] float fallSpeed = 2f;
     public float acceleration = 2;
 
     [Header("Booleans")]
@@ -43,7 +43,7 @@ public class InputScript : MonoBehaviour
         if (controller.isGrounded && verticalVel < 0f)
             verticalVel = -2f;
         else
-            verticalVel += Physics.gravity.y * Time.deltaTime;
+            verticalVel += 9.81f * Time.deltaTime;
 
         controller.Move(Vector3.up * verticalVel * fallSpeed * Time.deltaTime);
     }
@@ -88,6 +88,7 @@ public class InputScript : MonoBehaviour
         transform.rotation = Quaternion.Slerp(transform.rotation, Quaternion.LookRotation(pos), rotationSpeed);
     }
 
+
     public void RotateToCamera(Transform t)
     {
         var forward = cam.transform.forward;
@@ -103,8 +104,9 @@ public class InputScript : MonoBehaviour
     {
         float inputMagnitude = moveAxis.magnitude;
 
-        if (inputMagnitude > 0.1f)
+        if (inputMagnitude > 0.01f)
             PlayerMoveAndRotation();
+
 
         anim.SetFloat("InputMagnitude", inputMagnitude * acceleration, 0.1f, Time.deltaTime);
     }
