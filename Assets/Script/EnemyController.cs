@@ -10,6 +10,7 @@ public class EnemyController : MonoBehaviour
     private EnemyAI enemyAI;
     private EnemyDetector enemyDetector;
     private CharacterController characterController;
+    [SerializeField] private GameObject DeathVFX;
 
     [Header("Stats")]
     public int health = 3;
@@ -41,6 +42,8 @@ public class EnemyController : MonoBehaviour
     public UnityEvent<EnemyController> OnMove;
     [SerializeField] private float deathRotationDuration = 0.5f;
     [SerializeField] private Vector3 deathRotationOffset = new Vector3(90f, 0f, 0f);
+
+
 
     void Start()
     {
@@ -158,6 +161,8 @@ public class EnemyController : MonoBehaviour
 
        
         StartCoroutine(RotateOnDeath());
+
+        Instantiate (DeathVFX, transform.position + Vector3.up * 0.5f, Quaternion.identity);
     }
 
     private IEnumerator RotateOnDeath()
