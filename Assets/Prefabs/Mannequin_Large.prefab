@@ -21,16 +21,24 @@ PrefabInstance:
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.32
+      value: -53.72
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.13
+      value: 4.13
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -6.13
+      value: 3.94
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c40cdb911b63d1b40b811950719b857c, type: 3}
       propertyPath: m_LocalRotation.w
@@ -222,7 +230,7 @@ CharacterController:
   m_SlopeLimit: 45
   m_StepOffset: 0.3
   m_SkinWidth: 0.08
-  m_MinMoveDistance: 0.001
+  m_MinMoveDistance: 0
   m_Center: {x: 0, y: 2.04, z: 0}
 --- !u!114 &231632982505615034
 MonoBehaviour:
@@ -236,13 +244,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 689ba7dc710de17409991160df022b35, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
-  health: 3
+  DeathVFX: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+  health: 10
   isPreparingAttack: 0
-  isMoving: 0
+  isMoving: 1
   isRetreating: 0
   isLockedTarget: 0
   isStunned: 0
-  isWaiting: 1
+  isWaiting: 0
   counterParticle: {fileID: 0}
   OnDamage:
     m_PersistentCalls:
@@ -267,9 +276,21 @@ MonoBehaviour:
       m_Calls: []
   OnMove:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   deathRotationDuration: 0.5
-  deathRotationOffset: {x: 90, y: 0, z: 0}
+  deathRotationOffset: {x: 90, y: -0.81, z: 0}
 --- !u!95 &8115887142701265827
 Animator:
   serializedVersion: 7

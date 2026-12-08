@@ -69,6 +69,9 @@ public class AudioManager : MonoBehaviour
    
     public void PlayDeath() => PlaySoundEffect(deathClip);
 
+    public void PlayEnemyMovement() => PlaySoundEffect(runningClip);
+
+    public void StopMusic() => musicSource.Stop();
     public void SetRunning(bool isRunning)
     {
         if (soundEffectSources == null || runningClip == null)
@@ -98,6 +101,7 @@ public class AudioManager : MonoBehaviour
     }
 
     
+
     public void PlayFireEffect() => PlaySoundEffect(fireEffectClip);
 
     

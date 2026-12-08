@@ -115,10 +115,10 @@ public class InputScript : MonoBehaviour
             anim.SetFloat("InputMagnitude", inputMagnitude, 0.05f, Time.deltaTime);
         }
 
-        
+       
 
 
-        anim.SetFloat("InputMagnitude", inputMagnitude * acceleration, 0.1f, Time.deltaTime);
+        anim.SetFloat("InputMagnitude", inputMagnitude * acceleration * 0.1f, 0.1f, Time.deltaTime);
     }
 
     #region Input

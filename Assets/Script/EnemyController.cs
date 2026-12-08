@@ -11,6 +11,7 @@ public class EnemyController : MonoBehaviour
     private EnemyDetector enemyDetector;
     private CharacterController characterController;
     [SerializeField] private GameObject DeathVFX;
+    AudioManager audioManager;
 
     [Header("Stats")]
     public int health = 3;
@@ -60,6 +61,7 @@ public class EnemyController : MonoBehaviour
         playerCombat.OnTrajectory.AddListener((x) => OnPlayerTrajectory(x));
 
         MovementCoroutine = StartCoroutine(EnemyMovement());
+        audioManager = AudioManager.Instance;
 
     }
 
@@ -158,8 +160,9 @@ public class EnemyController : MonoBehaviour
         characterController.enabled = false;
         animator.SetTrigger("Death");
         enemyAI.SetEnemyAvailiability(this, false);
+        audioManager.PlayDeath();
 
-       
+
         StartCoroutine(RotateOnDeath());
 
         Instantiate (DeathVFX, transform.position + Vector3.up * 0.5f, Quaternion.identity);
@@ -285,12 +288,14 @@ public class EnemyController : MonoBehaviour
             else
                 PrepareAttack(false);
         }
+        audioManager.PlayEnemyMovement();
     }
 
     private void Attack()
     {
         transform.DOMove(transform.position + (transform.forward / 1), .5f);
         animator.SetTrigger("Punch");
+        audioManager.PlayAttack();
     }
 
     public void HitEvent()
@@ -299,6 +304,7 @@ public class EnemyController : MonoBehaviour
             playerCombat.DamageEvent();
 
         PrepareAttack(false);
+        audioManager.PlayHit();
     }
 
     public void StopMoving()

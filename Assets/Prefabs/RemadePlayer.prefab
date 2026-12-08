@@ -46,7 +46,6 @@ GameObject:
   - component: {fileID: 8432542676963887268}
   - component: {fileID: 4921576566176178522}
   - component: {fileID: 6481954999665714035}
-  - component: {fileID: 1645270251634709666}
   - component: {fileID: 2973063753519968502}
   m_Layer: 6
   m_Name: RemadePlayer
@@ -223,18 +222,6 @@ MonoBehaviour:
   leftHand: {fileID: 980679243806298969}
   rightFoot: {fileID: 3265442625543771917}
   leftFoot: {fileID: 3265442625543771917}
---- !u!114 &1645270251634709666
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5166748261529746440}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c823e064a75fe724293d5f0399f4ebff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneDebugger
 --- !u!82 &2973063753519968502
 AudioSource:
   m_ObjectHideFlags: 0

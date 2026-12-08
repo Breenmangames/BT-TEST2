@@ -9,6 +9,8 @@ public class EnemyDetector : MonoBehaviour
     private InputScript inputScript;
     private BattleSystem battleSystem;
 
+    BoxCollider boxCollider;
+
     public LayerMask layerMask;
 
     [SerializeField] Vector3 inputDirection;
@@ -20,6 +22,7 @@ public class EnemyDetector : MonoBehaviour
     {
         inputScript = GetComponentInParent<InputScript>();
         battleSystem = GetComponentInParent<BattleSystem>();
+        boxCollider = GetComponent<BoxCollider>();
     }
 
     private void Update()
@@ -41,7 +44,7 @@ public class EnemyDetector : MonoBehaviour
 
         if (Physics.SphereCast(transform.position, 2f, inputDirection, out info, 10, layerMask))
         {
-            if (info.collider.transform.GetComponent<EnemyController>().IsAttackable())
+            if (info.collider.transform.GetComponent<EnemyController>().IsAttackable() && info.collider.transform.GetComponentInChildren<BoxCollider>() == boxCollider)
                 currentTarget = info.collider.transform.GetComponent<EnemyController>();
         }
     }

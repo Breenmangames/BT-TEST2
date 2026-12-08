@@ -13,6 +13,8 @@ public class EnemyAI : MonoBehaviour
     
     private List<int> enemyIndexes;
 
+    BoxCollider boxCollider;
+
     [Header("Main AI Loop - Settings")]
     private Coroutine AI_Loop_Coroutine;
 
@@ -20,6 +22,8 @@ public class EnemyAI : MonoBehaviour
     void Start()
     {
         enemies = GetComponentsInChildren<EnemyController>();
+        
+        boxCollider = GetComponent<BoxCollider>();
 
         allEnemies = new EnemyStructure[enemies.Length];
 
