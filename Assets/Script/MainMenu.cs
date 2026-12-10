@@ -8,7 +8,7 @@ public class MainMenu : MonoBehaviour
     public void StartGame()
     {
         // Load the game scene (replace "GameScene" with your actual scene name)
-        SceneManager.LoadScene("GameScene");
+        SceneManager.LoadScene("RemakeScene");
 
 
         if (AudioManager.Instance != null)
