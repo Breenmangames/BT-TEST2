@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2298987514545389126}
   - component: {fileID: 7380868615976847608}
   - component: {fileID: 3982253814147366174}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Splash
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4914,7 +4914,7 @@ GameObject:
   - component: {fileID: 4626186981974924010}
   - component: {fileID: 5836409673674948726}
   - component: {fileID: 3406812036232709111}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: RainDrops
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9758,7 +9758,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3486623708507459166}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: RainFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}

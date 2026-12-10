@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 9222425354549193982}
   - component: {fileID: 2835324520796303005}
   - component: {fileID: 4608620136705888900}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Center
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4914,7 +4914,7 @@ GameObject:
   - component: {fileID: 1428094243735845178}
   - component: {fileID: 7462696432006397607}
   - component: {fileID: 3999037299728547456}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: OuterFlame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9817,7 +9817,7 @@ GameObject:
   - component: {fileID: 3579310029215949314}
   - component: {fileID: 4755969601182469842}
   - component: {fileID: 2479930029927425412}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14720,7 +14720,7 @@ GameObject:
   - component: {fileID: 2281892726005409516}
   - component: {fileID: 2470588085049006604}
   - component: {fileID: 4827948997736313410}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Ember
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19563,7 +19563,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7139884757251794240}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Bonfire
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -10547,6 +10547,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -10555,6 +10563,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -10562,6 +10574,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -10619,6 +10635,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bonfire (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10640,7 +10660,7 @@ GameObject:
   - component: {fileID: 562297356}
   - component: {fileID: 562297355}
   - component: {fileID: 562297354}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20874,6 +20894,71 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 0586256338ddcd347b23815164357b05, type: 3}
   m_PrefabInstance: {fileID: 376327056}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &855618548
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 48.53
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.47
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 92.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 861334616628936630, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_Name
+      value: Primitive_Slope (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 861334616628936630, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
 --- !u!1001 &856711762
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22975,7 +23060,7 @@ GameObject:
   - component: {fileID: 965452432}
   - component: {fileID: 965452434}
   - component: {fileID: 965452433}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -28146,9 +28231,33 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2927579887831204539, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 5609175666611008726, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
       propertyPath: m_Name
       value: NoxiousGas
+      objectReference: {fileID: 0}
+    - target: {fileID: 5609175666611008726, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6049848086173599211, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6131882333266381078, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7206753557036778325, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7667022232328885880, guid: 8e7fb5a7c8eb7de46ac8ffcd580f7796, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -28238,6 +28347,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -28246,6 +28363,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -28253,6 +28374,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -28309,6 +28434,10 @@ PrefabInstance:
     - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_Name
       value: Bonfire (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -28782,6 +28911,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 1385459358617145883, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2407847423736351351, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2792859548066628326, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3261276534599295306, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3358117932415185575, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 5006027638508501586, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.3097076
@@ -28837,6 +28986,10 @@ PrefabInstance:
     - target: {fileID: 6816532630848999276, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
       propertyPath: m_Name
       value: Heal
+      objectReference: {fileID: 0}
+    - target: {fileID: 6816532630848999276, guid: bfbdd295a049fed448463d477648e9c0, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -29593,7 +29746,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1053341216}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: VFX
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31553,11 +31706,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 48.53
+      value: 49.24
       objectReference: {fileID: 0}
     - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.47
+      value: 0.33
       objectReference: {fileID: 0}
     - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -31615,7 +31768,7 @@ GameObject:
   - component: {fileID: 1179694299}
   - component: {fileID: 1179694298}
   - component: {fileID: 1179694297}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke (6)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -41475,6 +41628,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -41483,6 +41644,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -41490,6 +41655,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -41546,6 +41715,10 @@ PrefabInstance:
     - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_Name
       value: Bonfire (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -42202,7 +42375,7 @@ GameObject:
   - component: {fileID: 1237649295}
   - component: {fileID: 1237649294}
   - component: {fileID: 1237649293}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke (5)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -50105,6 +50278,71 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4222990410866888574, guid: 9948eba1d918e6640bc5a5834c647866, type: 3}
   m_PrefabInstance: {fileID: 220030231}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1372993301
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 49.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 93.03
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 53977128904582412, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 861334616628936630, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_Name
+      value: Primitive_Slope (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 861334616628936630, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 186313f3753fb7b4b90a90b727cfb8dd, type: 3}
 --- !u!1001 &1377961746
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -50935,6 +51173,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -50943,6 +51189,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -50950,6 +51200,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -51006,6 +51260,10 @@ PrefabInstance:
     - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_Name
       value: Bonfire (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -51332,7 +51590,7 @@ GameObject:
   - component: {fileID: 1425165040}
   - component: {fileID: 1425165042}
   - component: {fileID: 1425165041}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -57665,6 +57923,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -57673,6 +57939,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -57680,6 +57950,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -57736,6 +58010,10 @@ PrefabInstance:
     - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_Name
       value: Bonfire (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -64875,9 +65153,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 6466834212504227159, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 6658932478529847414, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 7066435370116936487, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
       propertyPath: m_Name
       value: StylisedCyclinderFire
+      objectReference: {fileID: 0}
+    - target: {fileID: 7066435370116936487, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7477819522543418886, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7591614502725167517, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
       propertyPath: m_LocalScale.x
@@ -64930,6 +65224,22 @@ PrefabInstance:
     - target: {fileID: 7591614502725167517, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7606965471729488011, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7777304236883236155, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7802159181370498474, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 7942379711012657178, guid: ba380c41bb1f74444ba921f81e152310, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -65910,6 +66220,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -65918,6 +66236,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -65925,6 +66247,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -65981,6 +66307,10 @@ PrefabInstance:
     - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_Name
       value: Bonfire (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -66580,6 +66910,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -66588,6 +66926,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -66595,6 +66937,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -66651,6 +66997,10 @@ PrefabInstance:
     - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_Name
       value: Bonfire (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -68562,6 +68912,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2034586741967830330, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2193775017575192487, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 2281892726005409516, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalPosition.y
       value: -0.036
@@ -68570,6 +68928,10 @@ PrefabInstance:
       propertyPath: VelocityModule.orbitalY.scalar
       value: -3.21
       objectReference: {fileID: 0}
+    - target: {fileID: 2765921654651663616, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalX.scalar
       value: 0.5
@@ -68577,6 +68939,10 @@ PrefabInstance:
     - target: {fileID: 4755969601182469842, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: VelocityModule.orbitalY.scalar
       value: -1.45
+      objectReference: {fileID: 0}
+    - target: {fileID: 6028789067043894287, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 7139884757251794240, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
       propertyPath: m_LocalScale.x
@@ -68634,6 +69000,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bonfire
       objectReference: {fileID: 0}
+    - target: {fileID: 7276657285439778020, guid: 8181a0aa0b8c43e49b732de45c870904, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -68652,6 +69022,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1053341216}
     m_Modifications:
+    - target: {fileID: 2073679656025791607, guid: 6b86231eb968fbd4785b3ce4ea55f324, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 3486623708507459166, guid: 6b86231eb968fbd4785b3ce4ea55f324, type: 3}
       propertyPath: m_LocalPosition.x
       value: 28.088814
@@ -68712,6 +69086,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.63
       objectReference: {fileID: 0}
+    - target: {fileID: 6720509868663934216, guid: 6b86231eb968fbd4785b3ce4ea55f324, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     - target: {fileID: 7380868615976847608, guid: 6b86231eb968fbd4785b3ce4ea55f324, type: 3}
       propertyPath: CollisionModule.m_Bounce.minMaxState
       value: 3
@@ -68719,6 +69097,10 @@ PrefabInstance:
     - target: {fileID: 8557416864989400290, guid: 6b86231eb968fbd4785b3ce4ea55f324, type: 3}
       propertyPath: m_Name
       value: RainFX
+      objectReference: {fileID: 0}
+    - target: {fileID: 8557416864989400290, guid: 6b86231eb968fbd4785b3ce4ea55f324, type: 3}
+      propertyPath: m_Layer
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -70578,6 +70960,10 @@ PrefabInstance:
       propertyPath: m_MinMoveDistance
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5911817197959475099, guid: 1e413327f9b5d2046b4d35bc0de0e587, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 512
+      objectReference: {fileID: 0}
     - target: {fileID: 7023554746068215675, guid: 1e413327f9b5d2046b4d35bc0de0e587, type: 3}
       propertyPath: ImpulseDefinition.AmplitudeGain
       value: 32.34515
@@ -70956,6 +71342,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 231632982505615034, guid: 6c21b8d0ac2128f4fa83cc748ac10d11, type: 3}
       propertyPath: isWaiting
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 231632982505615034, guid: 6c21b8d0ac2128f4fa83cc748ac10d11, type: 3}
+      propertyPath: isRetreating
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 231632982505615034, guid: 6c21b8d0ac2128f4fa83cc748ac10d11, type: 3}
@@ -71349,7 +71739,7 @@ GameObject:
   - component: {fileID: 2063972355}
   - component: {fileID: 2063972357}
   - component: {fileID: 2063972356}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -77813,3 +78203,5 @@ SceneRoots:
   - {fileID: 1076492750}
   - {fileID: 2076753396}
   - {fileID: 1179615310}
+  - {fileID: 855618548}
+  - {fileID: 1372993301}

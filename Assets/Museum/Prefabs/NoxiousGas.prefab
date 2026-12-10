@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3340560525913035014}
   - component: {fileID: 5143284112493857771}
   - component: {fileID: 2808465195524795599}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Center
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4912,7 +4912,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2230963798302082289}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: NoxiousGas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4950,7 +4950,7 @@ GameObject:
   - component: {fileID: 6412724500690829271}
   - component: {fileID: 7680139345357249967}
   - component: {fileID: 954844830209801320}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: OuterFlame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9853,7 +9853,7 @@ GameObject:
   - component: {fileID: 8867711718124231032}
   - component: {fileID: 163732740105930216}
   - component: {fileID: 4356092790679841663}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Smoke
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -14756,7 +14756,7 @@ GameObject:
   - component: {fileID: 4397278676033977619}
   - component: {fileID: 1143088788877772023}
   - component: {fileID: 8714083349836792200}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: ExtraCenter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -19659,7 +19659,7 @@ GameObject:
   - component: {fileID: 7005001795132054542}
   - component: {fileID: 2200068177044958310}
   - component: {fileID: 7612782434200361436}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Ember
   m_TagString: Untagged
   m_Icon: {fileID: 0}

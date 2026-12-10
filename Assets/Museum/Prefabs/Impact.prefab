@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3754610032906977355}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Impact
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -45,7 +45,7 @@ GameObject:
   - component: {fileID: 2918415830568160639}
   - component: {fileID: 8241618404862850319}
   - component: {fileID: 6799482836059860124}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Burst
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4948,7 +4948,7 @@ GameObject:
   - component: {fileID: 8067995248897665493}
   - component: {fileID: 2853217142845390002}
   - component: {fileID: 1139218436932835852}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Ring
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -9851,7 +9851,7 @@ GameObject:
   - component: {fileID: 6405459611905181272}
   - component: {fileID: 3417004863518018335}
   - component: {fileID: 4882050777358435318}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Burst (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
