@@ -251,9 +251,9 @@ public class EnemyController : MonoBehaviour
         if (direction == -Vector3.forward)
             moveSpeed = 2;
 
-        
-        animator.SetFloat("InputMagnitude", (characterController.velocity.normalized.magnitude * direction.z) / (5 / moveSpeed), .2f, Time.deltaTime);
-       
+
+        float normalizedSpeed = characterController.velocity.magnitude / 5f;
+        animator.SetFloat("InputMagnitude", Mathf.Clamp01(normalizedSpeed), 0.2f, Time.deltaTime);
         if (!isMoving)
             return;
 

@@ -32,6 +32,7 @@ public class InputScript : MonoBehaviour
         anim = this.GetComponent<Animator>();
         cam = Camera.main;
         controller = this.GetComponent<CharacterController>();
+        
     }
 
     void Update()

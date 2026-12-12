@@ -43,36 +43,45 @@ public class EnemyAI : MonoBehaviour
 
     IEnumerator AI_Loop(EnemyController enemy)
     {
-        if (AliveEnemyCount() == 0)
+        while (AliveEnemyCount() > 0)
         {
-            StopCoroutine(AI_Loop(null));
-            yield break;
+            yield return new WaitForSeconds(Random.Range(.5f, 1.5f));
+
+            EnemyController attackingEnemy = RandomEnemyExcludingOne(enemy);
+
+            if (attackingEnemy == null)
+                attackingEnemy = RandomEnemy();
+
+            if (!IsAvailable(attackingEnemy))
+                continue;
+
+            yield return new WaitUntil(() => !IsAvailable(attackingEnemy) || !attackingEnemy.IsRetreating());
+            if (!IsAvailable(attackingEnemy))
+                continue;
+
+            yield return new WaitUntil(() => !IsAvailable(attackingEnemy) || !attackingEnemy.IsLockedTarget());
+            if (!IsAvailable(attackingEnemy))
+                continue;
+
+            yield return new WaitUntil(() => !IsAvailable(attackingEnemy) || !attackingEnemy.IsStunned());
+            if (!IsAvailable(attackingEnemy))
+                continue;
+
+            attackingEnemy.SetAttack();
+            yield return new WaitUntil(() => !IsAvailable(attackingEnemy) || !attackingEnemy.IsPreparingAttack());
+
+            if (!IsAvailable(attackingEnemy))
+                continue;
+
+            attackingEnemy.SetRetreat();
+            enemy = attackingEnemy;
+            yield return new WaitForSeconds(Random.Range(0, .5f));
         }
+    }
 
-        yield return new WaitForSeconds(Random.Range(.5f, 1.5f));
-
-        EnemyController attackingEnemy = RandomEnemyExcludingOne(enemy);
-
-        if (attackingEnemy == null)
-            attackingEnemy = RandomEnemy();
-
-        if (attackingEnemy == null)
-            yield break;
-
-        yield return new WaitUntil(() => attackingEnemy.IsRetreating() == false);
-        yield return new WaitUntil(() => attackingEnemy.IsLockedTarget() == false);
-        yield return new WaitUntil(() => attackingEnemy.IsStunned() == false);
-
-        attackingEnemy.SetAttack();
-
-        yield return new WaitUntil(() => attackingEnemy.IsPreparingAttack() == false);
-
-        attackingEnemy.SetRetreat();
-
-        yield return new WaitForSeconds(Random.Range(0, .5f));
-
-        if (AliveEnemyCount() > 0)
-            AI_Loop_Coroutine = StartCoroutine(AI_Loop(attackingEnemy));
+    bool IsAvailable(EnemyController enemy)
+    {
+        return enemy != null && enemy.isActiveAndEnabled;
     }
 
     public EnemyController RandomEnemy()
@@ -144,11 +153,17 @@ public class EnemyAI : MonoBehaviour
         int count = 0;
         for (int i = 0; i < allEnemies.Length; i++)
         {
+
+            if (allEnemies[i].enemyScript != null && allEnemies[i].enemyScript.isActiveAndEnabled)
+            {
+                count++;
+            }
             if (allEnemies[i].enemyScript.isActiveAndEnabled)
             {
                 count++;
             }
         }
+      
         aliveEnemyCount = count;
         return count;
     }

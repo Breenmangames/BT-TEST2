@@ -75,7 +75,7 @@ public class BattleSystem : MonoBehaviour
         }
     }
 
-    //This function gets called whenever the player inputs the punch action
+    
     void AttackCheck()
     {
         if (isAttackingEnemy)
@@ -85,16 +85,16 @@ public class BattleSystem : MonoBehaviour
         }
 
        
-        // Get target from detector
+        
         EnemyController detectorTarget = enemyDetector.CurrentTarget();
         
 
-        // Simple assignment
+        
         lockedTarget = detectorTarget;
 
         
 
-        // If no target from detector, get random
+       
         if (lockedTarget == null)
         {
             
@@ -344,7 +344,7 @@ public class BattleSystem : MonoBehaviour
     void LerpCharacterAcceleration()
     {
         inputScript.acceleration = 0;
-        DOVirtual.Float(1f, 0, .6f, ((acceleration) => inputScript.acceleration = acceleration));
+        DOVirtual.Float(0f, 1f, .6f, ((acceleration) => inputScript.acceleration = acceleration));
     }
 
     bool isLastHit()
@@ -352,7 +352,12 @@ public class BattleSystem : MonoBehaviour
         if (lockedTarget == null)
             return false;
 
-        return enemyAI.AliveEnemyCount() == 1 && lockedTarget.health <= 1;
+        if (enemyAI.AliveEnemyCount() == 1 && lockedTarget.health <= 1)
+        {
+            animator.Play("Cheering");
+            return true;
+        }
+        return false;
     }
 
     #region Input
