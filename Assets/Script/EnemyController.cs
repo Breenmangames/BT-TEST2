@@ -150,7 +150,7 @@ public class EnemyController : MonoBehaviour
         }
     }
 
- 
+
 
     void Death()
     {
@@ -165,7 +165,7 @@ public class EnemyController : MonoBehaviour
 
         StartCoroutine(RotateOnDeath());
 
-        Instantiate (DeathVFX, transform.position + Vector3.up * 0.5f, Quaternion.identity);
+        Instantiate(DeathVFX, transform.position + Vector3.up * 0.5f, Quaternion.identity);
     }
 
     private IEnumerator RotateOnDeath()
@@ -240,6 +240,7 @@ public class EnemyController : MonoBehaviour
             counterParticle.Stop();
         }
     }
+ 
 
     void MoveEnemy(Vector3 direction)
     {
@@ -290,8 +291,10 @@ public class EnemyController : MonoBehaviour
             else
                 PrepareAttack(false);
         }
-        audioManager.PlayEnemyMovement();
-    }
+        FootstepEvent();
+
+
+}
 
     private void Attack()
     {
@@ -308,7 +311,10 @@ public class EnemyController : MonoBehaviour
         PrepareAttack(false);
         audioManager.PlayHit();
     }
-
+    public void FootstepEvent()
+    {
+        audioManager.PlayEnemyMovement();
+    }
     public void StopMoving()
     {
         isMoving = false;
