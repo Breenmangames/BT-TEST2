@@ -254,6 +254,8 @@ public class EnemyController : MonoBehaviour
 
         float normalizedSpeed = characterController.velocity.magnitude / 5f;
         animator.SetFloat("InputMagnitude", Mathf.Clamp01(normalizedSpeed), 0.2f, Time.deltaTime);
+        animator.SetBool("Strafe", (direction == Vector3.right || direction == Vector3.left));
+        animator.SetFloat("StrafeDirection", direction.normalized.x, .2f, Time.deltaTime);
         if (!isMoving)
             return;
 

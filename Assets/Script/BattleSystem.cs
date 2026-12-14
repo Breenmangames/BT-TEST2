@@ -22,8 +22,10 @@ public class BattleSystem : MonoBehaviour
         {
             if (_lockedTarget != value)
             {
-                Debug.Log($"LockedTarget changed from {(_lockedTarget?.name ?? "NULL")} to {(value?.name ?? "NULL")}");
-              
+                string oldName = _lockedTarget == null ? "NULL" : _lockedTarget.name;
+                string newName = value == null ? "NULL" : value.name;
+                Debug.Log($"LockedTarget changed from {oldName} to {newName}");
+
             }
             _lockedTarget = value;
         }

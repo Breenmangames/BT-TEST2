@@ -158,10 +158,7 @@ public class EnemyAI : MonoBehaviour
             {
                 count++;
             }
-            if (allEnemies[i].enemyScript.isActiveAndEnabled)
-            {
-                count++;
-            }
+           
         }
       
         aliveEnemyCount = count;

@@ -44,8 +44,12 @@ public class EnemyDetector : MonoBehaviour
 
         if (Physics.SphereCast(transform.position, 2f, inputDirection, out info, 10, layerMask))
         {
-            if (info.collider.transform.GetComponent<EnemyController>().IsAttackable() && info.collider.transform.GetComponentInChildren<BoxCollider>() == boxCollider)
-                currentTarget = info.collider.transform.GetComponent<EnemyController>();
+            EnemyController hitEnemy = info.collider.GetComponentInParent<EnemyController>();
+
+            if (hitEnemy != null && hitEnemy.IsAttackable())
+            {
+                currentTarget = hitEnemy;
+            }
         }
     }
 
