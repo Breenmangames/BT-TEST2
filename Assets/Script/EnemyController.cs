@@ -313,7 +313,7 @@ public class EnemyController : MonoBehaviour
     }
     public void FootstepEvent()
     {
-        audioManager.PlayEnemyMovement();
+        //audioManager.PlayEnemyMovement();
     }
     public void StopMoving()
     {

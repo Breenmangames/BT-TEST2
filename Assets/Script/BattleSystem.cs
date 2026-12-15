@@ -165,14 +165,17 @@ public class BattleSystem : MonoBehaviour
 
         if (isLastHit())
             StartCoroutine(FinalBlowCoroutine());
-
+        
         if (target == null)
+        {
+            animator.SetTrigger(attackTrigger);
             return;
+        }
 
         target.StopMoving();
-        MoveTorwardsTarget(target, movementDuration);
+        MoveTorwardsTarget(target, movementDuration, attackTrigger);
 
-        
+
         StartCoroutine(BackupDamageSystem(target, movementDuration)); //attackCheck isnt working properly so this is a backup system to ensure damage is applied
 
         IEnumerator BackupDamageSystem(EnemyController enemy, float delay)
@@ -220,11 +223,22 @@ public class BattleSystem : MonoBehaviour
         }
     }
 
-    void MoveTorwardsTarget(EnemyController target, float duration)
+    void MoveTorwardsTarget(EnemyController target, float duration, string attackTrigger)
     {
         OnTrajectory.Invoke(target);
-        transform.DOLookAt(target.transform.position, 2f);
-        transform.DOMove(TargetOffset(target.transform), duration);
+
+        Vector3 landingPosition = TargetOffset(target.transform);
+        Vector3 facingPosition = target.transform.position;
+        facingPosition.y = transform.position.y;
+
+        transform.DOLookAt(facingPosition, 0.2f, AxisConstraint.Y)
+            .SetEase(Ease.OutSine);
+
+        animator.SetTrigger("Jump");
+
+        transform.DOJump(landingPosition, 0.8f, 1, duration)
+            .SetEase(Ease.OutSine)
+            .OnComplete(() => animator.SetTrigger(attackTrigger));
     }
 
     void CounterCheck()
